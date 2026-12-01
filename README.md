@@ -34,3 +34,5 @@ Created as a Web Development Capstone Project to practice HTML and CSS and stren
 
 This is an educational project inspired by Netflix.
 It is not affiliated with or endorsed by Netflix.
+# Team 1 
+Members: Neerav,Pranshu
